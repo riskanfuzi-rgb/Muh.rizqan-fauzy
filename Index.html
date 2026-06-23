@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akidah Akhlak Interaktif</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HALAMAN AWAL */
+#home {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+/* MENU */
+#menu {
+    display: none;
+    padding: 30px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    min-height: 100vh;
+    color: white;
+    text-align: center;
+}
+
+button {
+    padding: 14px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* MATERI */
+#materi {
+    display: none;
+    background: white;
+    color: black;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 1000px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.box {
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HALAMAN AWAL -->
+<div id="home">
+    <div>
+        <h1>📚 Pembelajaran Akidah Akhlak</h1>
+        <p>Belajar lebih mudah, lengkap, dan interaktif</p>
+        <button onclick="masukMenu()">Mulai</button>
+    </div>
+</div>
+
+<!-- MENU -->
+<div id="menu">
+
+    <h1>Pilih Menu</h1>
+
+    <button onclick="toggleMateri()">📖 Materi</button>
+    <button onclick="bukaUjian()">📝 Ujian</button>
+
+    <div id="materi">
+
+        <!-- 1 -->
+        <div class="box">
+            <h2>1. Pengertian Akidah</h2>
+            <p>
+                Akidah merupakan keyakinan yang kuat dan mantap di dalam hati seorang Muslim terhadap Allah SWT serta seluruh ajaran yang dibawa oleh Nabi Muhammad SAW. Akidah tidak cukup hanya dipahami, tetapi harus diyakini tanpa keraguan sedikit pun.
+            </p>
+
+            <p><b>Rukun Iman:</b></p>
+            <ol>
+                <li>Iman kepada Allah SWT → meyakini Allah sebagai satu-satunya Tuhan</li>
+                <li>Iman kepada malaikat → makhluk Allah yang selalu taat</li>
+                <li>Iman kepada kitab → petunjuk hidup dari Allah</li>
+                <li>Iman kepada rasul → utusan Allah untuk manusia</li>
+                <li>Iman kepada hari akhir → kehidupan setelah mati</li>
+                <li>Iman kepada qada dan qadar → ketentuan Allah</li>
+            </ol>
+
+            <p>
+                Akidah adalah dasar utama dalam Islam. Jika akidah seseorang benar, maka amal dan perilakunya juga akan benar.
+            </p>
+        </div>
+
+        <!-- 2 -->
+        <div class="box">
+            <h2>2. Pengertian Akhlak</h2>
+            <p>
+                Akhlak adalah sikap, perilaku, dan kebiasaan manusia dalam kehidupan sehari-hari, baik terhadap Allah, manusia, maupun lingkungan.
+            </p>
+
+            <h3>Akhlak Terpuji (Mahmudah)</h3>
+            <ul>
+                <li>Jujur dalam perkataan dan perbuatan</li>
+                <li>Sabar menghadapi ujian</li>
+                <li>Amanah (dapat dipercaya)</li>
+                <li>Sopan santun kepada orang lain</li>
+                <li>Rendah hati</li>
+                <li>Suka membantu sesama</li>
+            </ul>
+
+            <h3>Akhlak Tercela (Madzmumah)</h3>
+            <ul>
+                <li>Berbohong</li>
+                <li>Sombong</li>
+                <li>Iri hati</li>
+                <li>Marah tidak terkendali</li>
+                <li>Menghina orang lain</li>
+                <li>Tidak bertanggung jawab</li>
+            </ul>
+
+            <p>
+                Akhlak baik membuat seseorang dihormati, sedangkan akhlak buruk merusak hubungan sosial.
+            </p>
+        </div>
+
+        <!-- 3 -->
+        <div class="box">
+            <h2>3. Ruang Lingkup Akidah Akhlak</h2>
+
+            <p><b>a. Hubungan dengan Allah SWT</b></p>
+            <p>Meliputi ibadah seperti salat, doa, membaca Al-Qur’an, dan bersyukur.</p>
+
+            <p><b>b. Hubungan dengan manusia</b></p>
+            <p>Saling menghormati, membantu, tidak menyakiti, dan menjaga hubungan baik.</p>
+
+            <p><b>c. Hubungan dengan lingkungan</b></p>
+            <p>Menjaga kebersihan, merawat alam, dan tidak merusak lingkungan.</p>
+        </div>
+
+        <!-- 4 -->
+        <div class="box">
+            <h2>4. Pentingnya Akidah Akhlak bagi Siswa</h2>
+            <ul>
+                <li>Membentuk kepribadian yang baik</li>
+                <li>Menjadi pedoman hidup</li>
+                <li>Membedakan baik dan buruk</li>
+                <li>Menghindari pergaulan negatif</li>
+                <li>Melatih disiplin dan tanggung jawab</li>
+                <li>Menciptakan lingkungan yang aman dan nyaman</li>
+            </ul>
+
+            <p>
+                Masa MTs adalah masa pembentukan karakter, sehingga akidah akhlak sangat penting untuk masa depan.
+            </p>
+        </div>
+
+        <!-- 5 -->
+        <div class="box">
+            <h2>5. Contoh Penerapan dalam Kehidupan</h2>
+            <ul>
+                <li>Mengucapkan salam kepada guru dan teman</li>
+                <li>Salat tepat waktu</li>
+                <li>Berkata jujur dalam kehidupan sehari-hari</li>
+                <li>Menghormati orang tua dan guru</li>
+                <li>Menjaga kebersihan lingkungan</li>
+                <li>Membantu teman yang kesulitan</li>
+                <li>Tidak mengejek orang lain</li>
+                <li>Bersikap sopan dalam pergaulan</li>
+            </ul>
+
+            <p>
+                Jika diterapkan terus-menerus, akan tercipta lingkungan yang damai dan penuh kebaikan.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+
+function masukMenu() {
+    document.getElementById("home").style.display = "none";
+    document.getElementById("menu").style.display = "block";
+}
+
+function toggleMateri() {
+    let m = document.getElementById("materi");
+    m.style.display = (m.style.display === "block") ? "none" : "block";
+}
+
+function bukaUjian() {
+    window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSdMKMwL-xokpPf-dRLdmo51yCAXDnOJtZtUSAubzEkxabxzrw/viewform?usp=publish-editor";
+}
+
+</script>
+
+</body>
+</html>
